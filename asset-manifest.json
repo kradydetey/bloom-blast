@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bloom-blast/static/css/main.a14200ef.css",
+    "main.js": "/bloom-blast/static/js/main.aee2d948.js",
+    "index.html": "/bloom-blast/index.html",
+    "main.a14200ef.css.map": "/bloom-blast/static/css/main.a14200ef.css.map",
+    "main.aee2d948.js.map": "/bloom-blast/static/js/main.aee2d948.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a14200ef.css",
+    "static/js/main.aee2d948.js"
+  ]
+}
