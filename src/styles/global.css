@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #1a0b0b;
+  color: #ffd7d7;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Bebas Neue', cursive;
+  letter-spacing: 2px;
+}
+
+.blood-gradient {
+  background: linear-gradient(135deg, #2c0b0b 0%, #4a1a1a 50%, #2c0b0b 100%);
+}
+
+.glass-effect {
+  background: rgba(255, 68, 68, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 68, 68, 0.2);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+}
+
+@keyframes bloodDrip {
+  0% { transform: translateY(-100%); opacity: 1; }
+  100% { transform: translateY(500%); opacity: 0; }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c41e1e;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #ff0000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff3333;
+}
